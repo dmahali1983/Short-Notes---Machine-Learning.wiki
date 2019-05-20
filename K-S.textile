@@ -97,3 +97,16 @@ library(e1071) : naiveBayes
 
 **Application:** Email spam filtering
 	
+**8.K-means:** Unsupervised Algorithm 
+**Types:**Clustering
+**Description:**	
+K-Means is one of the most popular ""clustering"" algorithms. K-means stores k centroids that it uses to define clusters. A point is considered to be in a particular cluster if it is closer to that cluster's centroid than any other centroid.
+
+K-Means finds the best centroids by alternating between (1) assigning data points to clusters based on the current centroids (2) chosing centroids (points which are the center of a cluster) based on the current assignment of data points to clusters."	
+**Python Pack:**
+sklearn.cluster.Kmeans
+sklearn.cluster.MiniBatchKMeans
+**R Pack:**
+library(stats) : kmeans	
+**Application:**Customer segementation
+
