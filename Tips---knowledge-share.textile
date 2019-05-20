@@ -1,0 +1,33 @@
+**1.Linear regression :** Supervised Algorithm 	
+ **Types:** regression 
+ **Description:**
+A supervised learning algorithm for finding the correlation between two continuous variables. After finding the correlation, it predicts a real value corresponding to the un-trained continuous variables.
+**Python Pack:**	
+sklearn.linear_model.ElasticNet
+sklearn.linear_model.Lasso
+sklearn.linear_model.LinearRegression
+sklearn.linear_model.Ridge
+sklearn.linear_model.SGDRegressor	
+**R Pack:**
+library(lars) : lars
+library(MASS) : lm.ridge
+library(stats) : lm
+library(stats) : glm
+library(glmnet) : glmnet	
+**Application:** Revenue prediction	
+
+ **2.Logistic regression:** Supervised Algorithm 	
+ **Types:** classification
+ **Description:**	
+Majorly used in binary classification problems. It predicts the occurrence of an event depending on the values of an independent variable,that could be categorical or numerical. For e.g. It can predict the chance that a patient has a particular disease given certain symptoms.
+**Python Pack:**	
+sklearn.linear_model.LogisticRegression
+sklearn.linear_model.SGDClassifier	
+**R Pack:**
+library(stats) : glm
+library(glmnet) : glmnet
+**Application:** Customer churn prediction
+
+	
+
+
