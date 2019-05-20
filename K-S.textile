@@ -1,3 +1,5 @@
+
+***
 **1.Linear regression :** Supervised Algorithm 	
  **Types:** regression 
  **Description:**
@@ -110,3 +112,12 @@ sklearn.cluster.MiniBatchKMeans
 library(stats) : kmeans	
 **Application:**Customer segementation
 
+
+
+
+
+| High Variance	 | Overfitting  | solution 	"Introduce Regularization
+Perform Cross Validation
+Reduce the number of features
+Increase the number of entries
+Ensembling"| 	When you build a model which has very high model accuracy on train data set and very low prediction accuracy in test data set then it is a indicator of overfitting |
