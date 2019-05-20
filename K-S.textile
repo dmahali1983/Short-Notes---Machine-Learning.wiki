@@ -29,5 +29,71 @@ library(glmnet) : glmnet
 **Application:** Customer churn prediction
 
 	
+**3.Support Vector Machines:** 	Supervised Algorithm 	
+ **Types:** Regression and classification	
+ **Description:**
+The fundamental idea behind SVM is to separate the classes with a straight line (hyper plane). Help to maximize the margin i.e. the distance between the separating hyperplane and the training classes that are closest to the hyperplane. Most commonly used in text classification problems.
+**Python Pack:**
+sklearn.svm.LinearSVC
+sklearn.svm.LinearSVR
+sklearn.svm.NuSVC
+sklearn.svm.NuSVR
+sklearn.svm.OneClassSVM
+sklearn.svm.SVC
+sklearn.svm.SVR
+**R Pack:**
+library(e1071) : svm	
+**Application:** Text classification	
+
+**4.Random Forest:** Supervised Algorithm 	
+**Types:** Regression and classification
+**Description:**
+Random Forest works on the same principle as Decision Tress; however, it does not select all the data points and variables in each of the trees. It randomly samples data points and variables in each of the tree that it creates and then combines the output at the end. It removes the bias that a decision tree model might introduce in the system. Also, it improves the predictive power significantly.
+**Python Pack:**	
+sklearn.ensemble.ExtraTreesClassifier
+sklearn.ensemble.ExtraTreesRegressor
+sklearn.ensemble.RandomForestClassifier
+sklearn.ensemble.RandomForestRegressor
+**R Pack:**
+library(randomForest) : randomForest	
+**Application:** Credit card fraud detection	
 
 
+**5.Gradient Boosting:** Supervised Algorithm 	
+**Types:** Regression and classification	
+**Description:**
+Parameter optimization algorithm to obtain the best value of parameters which will give the highest accuracy on validation data. SGD or stochastic gradient descent is a form of gradient descent in which parameters are updated for each training data.
+**Python Pack:**
+sklearn.ensemble.GradientBoostingClassifier
+sklearn.ensemble.GradientBoostingRegressor
+**R Pack:**	
+library(gbm) : gbm		
+
+
+**6.K-nearest Neighbors:** Supervised Algorithm 	
+**Types:** Regression and classification
+**Description:**
+Here ‘K’ is the number that decides how many neighbors are defined based on distance metric that influence the classification. Classification is done by majority vote of its neighbors, and assigned to the class most common amongst its K nearest neighbors measured by a distance function. If K=1, then assign to the class to nearest neighbor.
+
+**Python Pack:**	
+sklearn.neighbors.KNeighborsClassifier
+sklearn.neighbors.KNeighborsRegressor
+**R Pack:**
+library(class): knn	
+**Application:** Bank credit risk analysis	
+
+**7.Naive Bayes:** Supervised Algorithm 	
+**Types:** classification
+**Description:**
+Classification technique based on Bayesian Theorem. Parameter estimation for naive bayes models uses the method of maximum likelihood. Assume that the value of a particular feature is independent of the value of any other feature, given the class variable. Particularly suited when the dimensionality of inputs is high.
+
+**Python Pack:**
+sklearn.naive_bayes.BernoulliNB
+sklearn.naive_bayes.GaussianNB
+sklearn.naive_bayes.MultinomialNB
+**R Pack:**
+library(klaR) : NaiveBayes
+library(e1071) : naiveBayes
+
+**Application:** Email spam filtering
+	
