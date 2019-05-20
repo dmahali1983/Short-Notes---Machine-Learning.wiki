@@ -121,3 +121,24 @@ Perform Cross Validation
 Reduce the number of features
 Increase the number of entries
 Ensembling"| 	When you build a model which has very high model accuracy on train data set and very low prediction accuracy in test data set then it is a indicator of overfitting |
+
+| Decision tree steps to find the root node |
+| Step 1:- How to find the Root Node
+
+Use Information gain to understand the each attribute information w.r.t target variable and place the attribute with the highest information gain as root node. |
+
+Step 2:- How to Find the Information Gain
+
+Please apply the entropy (Mathematical Formulae) to calculate Information Gain. Gain (T,X) = Entropy(T) – Entropy(T,X) here represent target variable and X represent features.
+
+Step3: Identification of Terminal Node
+
+Based on the information gain value obtained from the above steps, identify the second most highest information gain and place it as the terminal node.
+
+Step 4: Predicted Outcome
+
+Recursively iterate the step4 till we obtain the leaf node which would be our predicted target variable.
+
+Step 5: Tree Pruning and optimization for good results
+
+It helps to reduce the size of decision trees by removing sections of the tree to avoid over fitting.|
